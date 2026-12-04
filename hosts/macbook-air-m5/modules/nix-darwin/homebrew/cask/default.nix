@@ -13,10 +13,10 @@
     nani
     orca
     phi
-    raycast
     steam
     symboliclinker
     thaw
+    tinycast
     wakatime
     zoom
   ]);
