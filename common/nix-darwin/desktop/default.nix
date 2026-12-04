@@ -11,7 +11,7 @@
       orientation = lib.mkDefault "bottom";
       persistent-apps = lib.mkDefault [
         "/Applications/Phi.app"
-        "/Applications/Orca.app"
+        "/Applications/T3 Code (Nightly).app"
         "/Applications/Rex.app"
         "/Applications/Muse.app"
         "/Applications/1Password.app"
