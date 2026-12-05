@@ -22,6 +22,7 @@
     podman
     rex
     ripgrep
+    sweet-server
     textlint
     tree-sitter
     uv
