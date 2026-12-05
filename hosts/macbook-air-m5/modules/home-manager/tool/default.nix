@@ -20,6 +20,7 @@
     opensrc
     pnpm
     podman
+    rex
     ripgrep
     textlint
     tree-sitter
