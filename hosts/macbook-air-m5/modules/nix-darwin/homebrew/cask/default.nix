@@ -14,6 +14,7 @@
     nani
     orca
     phi
+    rex-app
     steam
     symboliclinker
     thaw
