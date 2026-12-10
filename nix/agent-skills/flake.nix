@@ -86,7 +86,7 @@
                 src = inputs.mizchi;
                 skills = [
                   "empirical-prompt-tuning"
-                  "gh-fix-ci"
+                  "github-develop"
                 ];
               }
               {
