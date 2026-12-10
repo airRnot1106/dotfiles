@@ -2,6 +2,8 @@
 let
   home = config.home.homeDirectory;
   log = "${home}/Library/Logs/rex-group-sessions.log";
+  orcaBots = "${home}/.orca/bots";
+  orcaBotsLog = "${home}/Library/Logs/check-orca-bots.log";
 in
 {
   home.file.".local/bin/rex".source =
@@ -23,6 +25,21 @@ in
       ThrottleInterval = 10;
       StandardOutPath = log;
       StandardErrorPath = log;
+    };
+  };
+
+  # Any change under the bots directory, including a SOUL.md edit, starts the check.
+  launchd.agents.check-orca-bots = {
+    enable = true;
+    config = {
+      ProgramArguments = [
+        "${config.xdg.configHome}/rex/bin/watch-orca-bots"
+        orcaBots
+      ];
+      WatchPaths = [ orcaBots ];
+      RunAtLoad = true;
+      StandardOutPath = orcaBotsLog;
+      StandardErrorPath = orcaBotsLog;
     };
   };
 }
