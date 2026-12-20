@@ -127,14 +127,6 @@
                 dir = "skills";
                 skills = [ "yomiyasu" ];
               }
-              {
-                live = ".config/rex";
-                dir = "skills";
-                skills = [
-                  "rex-workspace"
-                  "orca-rex-delegation"
-                ];
-              }
             ];
           };
         };

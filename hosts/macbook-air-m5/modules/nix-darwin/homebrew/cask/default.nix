@@ -12,7 +12,6 @@
     keyboardcleantool
     maccy
     nani
-    orca
     phi
     rex-app
     steam
