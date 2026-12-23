@@ -2,7 +2,6 @@
 {
   imports = [
     modules.nix-darwin.homebrew.cask."1password"
-    modules.nix-darwin.homebrew.cask."t3-code@nightly"
   ]
   ++ (with modules.nix-darwin.homebrew.cask; [
     ghostty

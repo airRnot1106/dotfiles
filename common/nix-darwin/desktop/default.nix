@@ -13,6 +13,7 @@
         "/Applications/Phi.app"
         "/Applications/Rex.app"
         "/Applications/Muse.app"
+        "/Applications/OpenBot.app"
         "/Applications/1Password.app"
         "/System/Applications/System\ Settings.app/"
       ];
