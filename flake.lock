@@ -70,11 +70,11 @@
     "airrnot": {
       "flake": false,
       "locked": {
-        "lastModified": 1795245576,
-        "narHash": "sha256-wuO61V2JJVja78lOdnCnByebUBsJMzxbAJsdn5tKeiU=",
+        "lastModified": 1798871107,
+        "narHash": "sha256-V4DkfFYrJsbTAAgeYl78QMPuh8JIGAG/jUYSJjMM0bc=",
         "owner": "airRnot1106",
         "repo": "skills",
-        "rev": "e78d023b408dcf1835646076d763ff171ba0ad74",
+        "rev": "1c8284f5991a31874556b6590e4e5b1d82c8a320",
         "type": "github"
       },
       "original": {

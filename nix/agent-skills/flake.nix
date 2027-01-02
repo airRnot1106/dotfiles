@@ -68,6 +68,7 @@
                 dir = "skills";
                 skills = [
                   "code-prose-writing"
+                  "japanese-output"
                   "japanese-tech-writing"
                 ];
               }
